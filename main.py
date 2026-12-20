@@ -5,8 +5,8 @@ import os
 
 REPLY = (
     "I am out of office until Monday, bravely ignoring email from a "
-    "beach chair; for emergencies, please panic quietly and email "
-    "again on Monday."
+    "beach chair; for emergencies, please panic quietly, in an "
+    "orderly fashion, and email again on Monday."
 )
 
 
@@ -17,7 +17,7 @@ def write_entry():
     target = os.path.join(folder, "entry.txt")
     with open(target, "w", encoding="utf-8") as handle:
         handle.write(REPLY)
-    # The gate caps the line at 200 characters; this one is under it.
+    # The gate caps the line at 200 characters; this one is 164.
     os.chmod(target, 0o644)
 
 
